@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Léman • Geneva flight practice</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0d222b;color:#fff8e6;font:16px system-ui;overflow:hidden}
+canvas{display:block}main{position:fixed;inset:0;display:grid;align-items:center;background:linear-gradient(90deg,#08212bf5,#092531bf 38%,transparent 80%);padding:6vw;overflow:auto}
+[hidden]{display:none}section{max-width:490px}small{font:bold 12px monospace;letter-spacing:3px;color:#97efd6}h1{font-size:clamp(52px,9vw,135px);margin:.05em 0;letter-spacing:-.075em;font-weight:530;line-height:1.15}p{line-height:1.6;color:#e4e8e4;margin:12px 0 24px}
+button,select{font:inherit;color:inherit;padding:13px 18px;border-radius:12px;background:#0e2d39dd;border:1px solid #739092;cursor:pointer;margin:4px 6px 4px 0}button:hover,select:hover{border-color:#adfce6}button:disabled{opacity:.5;cursor:wait}#vr{background:#a4f0d9;color:#102935;font-weight:650}label{font-size:14px;white-space:nowrap}input{accent-color:#91e5c8}main[hidden]~footer{font-size:9px;opacity:.66}footer{position:fixed;bottom:0;right:0;background:#112936bb;padding:4px 9px;font:11px system-ui}a{color:inherit}#status{font:14px system-ui;color:#ffda95;min-height:22px}
+</style>
+<main id="home"><section>
+<small>LSGG &nbsp; / &nbsp; GENÈVE &nbsp; • &nbsp; 46°15′ N</small>
+<h1>Léman</h1>
+<p>Open-air flight practice over Geneva.<br>Grab the yoke, set your power and follow the lights.</p>
+<select id="mode"><option>Short final · 1.7 NM</option><option>Long final · 3.5 NM</option><option>Depart runway 22</option><option>Lake Geneva tour</option></select>
+<label><input type="checkbox" id="wind"> 6 kt crosswind</label>
+<p><button id="vr" disabled>Enter Quest VR</button><button id="flat" disabled>Desktop flight</button></p>
+<div id="status">Preparing the Geneva basin…</div>
+</section></main>
+<footer>© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · OpenFreeMap · Elevation via AWS Terrain Tiles</footer>
+<script type="module" src="main.js"></script></html>
